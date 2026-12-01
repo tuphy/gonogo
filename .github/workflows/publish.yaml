@@ -1,0 +1,12 @@
+name: Publish
+
+on:
+  release:
+    types:
+      - published
+  workflow_dispatch:
+
+jobs:
+  publish:
+    uses: tuphy/ci/.github/workflows/publish-crate.yaml@main
+    secrets: inherit
