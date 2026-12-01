@@ -1,0 +1,12 @@
+[package]
+name = "gonogo"
+version = "0.1.0"
+edition = "2024"
+description = "Validation for Tuphy Rust projects."
+license = "MIT"
+repository = "https://github.com/tuphy/gonogo"
+readme = "README.md"
+keywords = ["validation", "validator"]
+
+[dependencies]
+pothole = { git = "https://github.com/tuphy/pothole.git", branch = "main" }
